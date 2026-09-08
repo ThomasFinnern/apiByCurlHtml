@@ -49,6 +49,8 @@ class http2tskFile extends baseCurlTask implements executeTasksInterface
 
     public function __construct($srcRoot = "")
     {
+        parent::__construct();
+
         $hasError = 0;
         try
         {
@@ -536,18 +538,18 @@ class http2tskFile extends baseCurlTask implements executeTasksInterface
         return $OutTxt;
     }
 
-    private function componentType(): string
-    {
-        if ($this->componentType == '')
-        {
-
-            $this->componentType = $this->detectCompTypeFromFile($this->manifestPathFileName);
-
-        }
-
-        return $this->componentType;
-    }
-
+//    private function componentType(): string
+//    {
+//        if ($this->componentType == '')
+//        {
+//
+//            $this->componentType = $this->detectCompTypeFromFile($this->manifestPathFileName);
+//
+//        }
+//
+//        return $this->componentType;
+//    }
+//
 //    private function detectCompTypeFromFile(string $manifestPathFileName): string
 //    {
 //
@@ -760,14 +762,20 @@ class http2tskFile extends baseCurlTask implements executeTasksInterface
         $date_format = 'Ymd';
         $date        = date($date_format);
 
-        $name             = $this->destinationExtensionName();
-        $componentVersion = $this->componentVersion();
-        $prefix           = $this->prefixZipName;
+  // undefined      $name             = $this->destinationExtensionName();
+        $name = 'dummyNameUndefined';
+
+        // $componentVersion = $this->componentVersion();
+        $componentVersion = 'componentVersionUndefined';
+        //$prefix           = $this->prefixZipName;
+        $prefix            = 'prefixIsUndefined';
 
         $ZipName = $name;
         if (strlen($prefix) > 0)
         {
-            $ZipName .= '.' . $this->prefixZipName;
+            // $ZipName .= '.' . $this->prefixZipName;
+            $ZipName .= '.' . 'prefixIsUndefined2';
+
         }
         $ZipName .= '.' . $componentVersion;
         $ZipName .= '_' . $date . '.zip';

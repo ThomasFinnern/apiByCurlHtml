@@ -64,3 +64,14 @@ curl communication error
 errCode: 3
 errMessage: "URL rejected: Port number was not a decimal number between 0 and 65535"
 
+--------------------------------------------------------
+curlErrResponse: 20260715_165550
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl communication error
+errCode: 60
+errMessage: "SSL certificate problem: unable to get local issuer certificate"
+

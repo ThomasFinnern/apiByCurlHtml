@@ -1029,6 +1029,11 @@ class baseCurlTask extends baseExecuteTasks
             foreach ($lines as $line)
             {
                 $trimmed = trim($line);
+
+                if (empty($trimmed)) {
+                    continue;
+                }
+
                 if (str_starts_with($trimmed, '//'))
                 {
                     continue;

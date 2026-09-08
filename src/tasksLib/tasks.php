@@ -166,11 +166,8 @@ class tasks
             }
             else
             {
-
-//                print ('!!! Task start id found in lines !!!' . PHP_EOL);
                 print ('!!! No Task lines detected !!!' . PHP_EOL);
                 // not working $realPath = realpath($taskFile);
-//                throw new \Exception('!!!No  Task id found in lines !!!');
                 throw new \Exception('!!! No Task lines detected !!!');
             }
 

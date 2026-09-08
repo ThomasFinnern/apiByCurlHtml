@@ -143,8 +143,6 @@ function test_01(): bool
 
     $test->srcFileName = 'd:\Entwickl\2025\_gitHub\apiByCurlHtml\src\curl_tsk_files\rsg2_getImages.tsk.http';
     $test->dstFileName = '';
-
-    $test->dstFileName = '';
     $test->dstPathName = '';
 
     $test->dstExtension = 'tsk';

@@ -20,7 +20,7 @@ class curlResponse
     public array|null|\stdClass $oResponse = null;
 
     //--- Complete response part ------------------------
-    public string $response_json_text = "";
+    public string $response_json_text = '';
 
     // json part of response as php object
     public string $response_pre_text = '';

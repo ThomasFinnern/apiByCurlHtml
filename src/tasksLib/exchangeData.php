@@ -9,7 +9,7 @@ namespace Finnern\apiByCurlHtml\src\tasksLib;
 /**
  * Not used originated from buildExtension project
  */
-class exchangeData extends task implements executeTasksInterface
+class exchangeData extends baseExecutionTask implements executeTasksInterface
 {
     public array $keepParams;
     public array $fetchParams;

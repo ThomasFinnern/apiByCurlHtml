@@ -129,7 +129,7 @@ class baseExecuteTasks extends task implements executeTasksInterface
 
 //                case strtolower('isnorecursion'):
 //                    print ('     option ' . $option->name . ': "' . $option->value . '"' . PHP_EOL);
-//                    $this->isNoRecursion = boolval($option->value);
+//                    $this->isNoRecursion = $this->trueOnEmptyString($option->value);
 //                    $isOptionConsumed = true;
 //                    break;
 
@@ -167,6 +167,27 @@ class baseExecuteTasks extends task implements executeTasksInterface
     {
         // TODO: Implement text() method.
         return "Not implemented yet";
+    }
+
+    /**
+     * Intention: a flag that is set in task '/isDefinedOk' but without true
+     * should be set anyhow for existence in task file
+     * Use instead of bool($optionValue)
+     * @param   mixed  $optionValue
+     *
+     * @return bool option value set to true on empty string otherwise boolval() operation result
+     */
+    public function trueOnEmptyString(mixed $optionValue): bool
+    {
+        // Standard
+        $bValue = boolval ($optionValue);
+
+        // not null but not set => true
+        if (isset($optionValue) && $optionValue == '') {
+            $bValue = true;
+        }
+
+        return $bValue;
     }
 
 

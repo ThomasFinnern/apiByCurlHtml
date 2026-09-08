@@ -3915,3 +3915,1551 @@ detail:
 error:    
 
 
+--------------------------------------------------------
+curlErrResponse: 20260620_083628
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260620_083928
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Class "Joomgallery\Component\Joomgallery\Api\Helper\ManifestHelper" not found in E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\Model\VersionModel.php:100
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\Controller\VersionController.php(124): Joomgallery\Component\Joomgallery\Api\Model\VersionModel->save(Array)
+#1 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomgallery\Component\Joomgallery\Api\Controller\VersionController->edit()
+#2 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('edit')
+#3 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#4 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#6 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#7 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#8 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#9 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260620_130626
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Class "Joomgallery\Component\Joomgallery\Api\Serializer\JoomgallerySerializer" not found in E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\View\Configinj\JsonapiView.php:62
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Factory\MVCFactory.php(220): Joomgallery\Component\Joomgallery\Api\View\Configinj\JsonapiView->__construct(Array)
+#1 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(609): Joomla\CMS\MVC\Factory\MVCFactory->createView('configinj', 'api', 'jsonapi', Array)
+#2 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(873): Joomla\CMS\MVC\Controller\BaseController->createView('configinj', 'api', 'jsonapi', Array)
+#3 E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\Controller\ConfiginjController.php(64): Joomla\CMS\MVC\Controller\BaseController->getView('configinj', 'jsonapi', 'api', Array)
+#4 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomgallery\Component\Joomgallery\Api\Controller\ConfiginjController->display()
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('display')
+#6 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#9 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#10 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#11 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#12 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260620_202457
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Class "Joomgallery\Component\Joomgallery\Api\Serializer\JoomgallerySerializer" not found in E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\View\Configs\JsonapiView.php:327
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Factory\MVCFactory.php(220): Joomgallery\Component\Joomgallery\Api\View\Configs\JsonapiView->__construct(Array)
+#1 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(609): Joomla\CMS\MVC\Factory\MVCFactory->createView('configs', 'api', 'jsonapi', Array)
+#2 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(873): Joomla\CMS\MVC\Controller\BaseController->createView('configs', 'api', 'jsonapi', Array)
+#3 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\ApiController.php(158): Joomla\CMS\MVC\Controller\BaseController->getView('configs', 'jsonapi', 'api', Array)
+#4 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomla\CMS\MVC\Controller\ApiController->displayItem()
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('displayitem')
+#6 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#9 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#10 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#11 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#12 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260620_203213
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Call to undefined method Joomla\CMS\MVC\Factory\ApiMVCFactory::getIdentity() in E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\JoomAdminModel.php:120
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Factory\MVCFactory.php(162): Joomgallery\Component\Joomgallery\Administrator\Model\JoomAdminModel->__construct(Array, Object(Joomla\CMS\MVC\Factory\ApiMVCFactory))
+#1 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Factory\ApiMVCFactory.php(41): Joomla\CMS\MVC\Factory\MVCFactory->createModel('config', 'Administrator', Array)
+#2 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(574): Joomla\CMS\MVC\Factory\ApiMVCFactory->createModel('config', 'api', Array)
+#3 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(761): Joomla\CMS\MVC\Controller\BaseController->createModel('config', 'api', Array)
+#4 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\ApiController.php(171): Joomla\CMS\MVC\Controller\BaseController->getModel('config', 'api', Array)
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomla\CMS\MVC\Controller\ApiController->displayItem()
+#6 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('displayitem')
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#9 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#10 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#11 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#12 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#13 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260620_211608
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Call to undefined method Joomla\CMS\MVC\Factory\ApiMVCFactory::getIdentity() in E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\JoomListModel.php:101
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\ImagetypesModel.php(45): Joomgallery\Component\Joomgallery\Administrator\Model\JoomListModel->__construct(Array)
+#1 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Factory\MVCFactory.php(162): Joomgallery\Component\Joomgallery\Administrator\Model\ImagetypesModel->__construct(Array, Object(Joomla\CMS\MVC\Factory\ApiMVCFactory))
+#2 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Factory\ApiMVCFactory.php(38): Joomla\CMS\MVC\Factory\MVCFactory->createModel('imagetypes', 'administrator', Array)
+#3 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Helper\JoomHelper.php(326): Joomla\CMS\MVC\Factory\ApiMVCFactory->createModel('imagetypes', 'administrator')
+#4 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\ConfigModel.php(536): Joomgallery\Component\Joomgallery\Administrator\Helper\JoomHelper::getRecords('imagetypes')
+#5 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\ConfigModel.php(201): Joomgallery\Component\Joomgallery\Administrator\Model\ConfigModel->getStaticprocessing()
+#6 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\View\JsonApiView.php(215): Joomgallery\Component\Joomgallery\Administrator\Model\ConfigModel->getItem()
+#7 E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\View\Configs\JsonapiView.php(376): Joomla\CMS\MVC\View\JsonApiView->displayItem()
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\ApiController.php(189): Joomgallery\Component\Joomgallery\Api\View\Configs\JsonapiView->displayItem()
+#9 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomla\CMS\MVC\Controller\ApiController->displayItem()
+#10 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('displayitem')
+#11 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#12 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#13 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#14 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#15 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#16 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#17 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260620_213759
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Resource not found
+code: 404
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260620_213946
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Resource not found
+code: 404
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260620_214457
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Call to undefined method Joomla\CMS\MVC\Factory\ApiMVCFactory::getIdentity() in E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Service\Access\Access.php:137
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Service\Access\AccessServiceTrait.php(56): Joomgallery\Component\Joomgallery\Administrator\Service\Access\Access->__construct('')
+#1 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\JoomAdminModel.php(177): Joomgallery\Component\Joomgallery\Administrator\Extension\JoomgalleryComponent->createAccess()
+#2 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\JoomAdminModel.php(709): Joomgallery\Component\Joomgallery\Administrator\Model\JoomAdminModel->getAcl()
+#3 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\ConfigModel.php(91): Joomgallery\Component\Joomgallery\Administrator\Model\JoomAdminModel->canEditState(Object(stdClass))
+#4 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\ApiController.php(446): Joomgallery\Component\Joomgallery\Administrator\Model\ConfigModel->getForm(Array, false)
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\ApiController.php(388): Joomla\CMS\MVC\Controller\ApiController->save(1)
+#6 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomla\CMS\MVC\Controller\ApiController->edit()
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('edit')
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#9 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#10 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#11 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#12 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#13 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#14 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260622_072818
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Resource not found
+code: 404
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260622_073033
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Resource not found
+code: 404
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260622_073141
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Resource not found
+code: 404
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260622_115119
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Field required: Title
+Field required: User Group
+code: 
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260622_120043
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Field required: Title
+Field required: User Group
+code: 
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260626_120139
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Resource not found
+code: 404
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260626_121110
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Resource not found
+code: 404
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260626_122231
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Resource not found
+code: 404
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260626_122426
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Resource not found
+code: 404
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260626_122459
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Forbidden
+code: 
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260626_122742
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Forbidden
+code: 
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260626_123022
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Forbidden
+code: 
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260628_164141
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    InvalidArgumentException: Invalid controller class: categories in E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ComponentDispatcher.php:174
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(59): Joomla\CMS\Dispatcher\ComponentDispatcher->getController('categories', 'Api', Array)
+#1 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#2 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#3 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#4 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#5 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#6 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#7 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260628_165319
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    InvalidArgumentException: Invalid controller class: categories in E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ComponentDispatcher.php:174
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(59): Joomla\CMS\Dispatcher\ComponentDispatcher->getController('categories', 'Api', Array)
+#1 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#2 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#3 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#4 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#5 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#6 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#7 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260628_165942
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Class "Joomgallery\Component\Joomgallery\Api\Serializer\JoomgallerySerializer" not found in E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\View\Categories\JsonapiView.php:156
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Factory\MVCFactory.php(220): Joomgallery\Component\Joomgallery\Api\View\Categories\JsonapiView->__construct(Array)
+#1 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(609): Joomla\CMS\MVC\Factory\MVCFactory->createView('categories', 'api', 'jsonapi', Array)
+#2 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(873): Joomla\CMS\MVC\Controller\BaseController->createView('categories', 'api', 'jsonapi', Array)
+#3 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\ApiController.php(158): Joomla\CMS\MVC\Controller\BaseController->getView('categories', 'jsonapi', 'api', Array)
+#4 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomla\CMS\MVC\Controller\ApiController->displayItem()
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('displayitem')
+#6 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#9 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#10 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#11 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#12 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260628_170049
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Class "Joomgallery\Component\Joomgallery\Api\Serializer\JoomgallerySerializer" not found in E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\View\Categories\JsonapiView.php:156
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Factory\MVCFactory.php(220): Joomgallery\Component\Joomgallery\Api\View\Categories\JsonapiView->__construct(Array)
+#1 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(609): Joomla\CMS\MVC\Factory\MVCFactory->createView('categories', 'api', 'jsonapi', Array)
+#2 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(873): Joomla\CMS\MVC\Controller\BaseController->createView('categories', 'api', 'jsonapi', Array)
+#3 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\ApiController.php(158): Joomla\CMS\MVC\Controller\BaseController->getView('categories', 'jsonapi', 'api', Array)
+#4 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomla\CMS\MVC\Controller\ApiController->displayItem()
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('displayitem')
+#6 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#9 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#10 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#11 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#12 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260628_171615
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Class "Joomgallery\Component\Joomgallery\Api\View\Categories\JoomSerializer" not found in E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\View\Categories\JsonapiView.php:156
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Factory\MVCFactory.php(220): Joomgallery\Component\Joomgallery\Api\View\Categories\JsonapiView->__construct(Array)
+#1 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(609): Joomla\CMS\MVC\Factory\MVCFactory->createView('categories', 'api', 'jsonapi', Array)
+#2 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(873): Joomla\CMS\MVC\Controller\BaseController->createView('categories', 'api', 'jsonapi', Array)
+#3 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\ApiController.php(158): Joomla\CMS\MVC\Controller\BaseController->getView('categories', 'jsonapi', 'api', Array)
+#4 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomla\CMS\MVC\Controller\ApiController->displayItem()
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('displayitem')
+#6 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#9 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#10 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#11 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#12 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260629_124126
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    InvalidArgumentException: Invalid controller class: images in E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ComponentDispatcher.php:174
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(59): Joomla\CMS\Dispatcher\ComponentDispatcher->getController('images', 'Api', Array)
+#1 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#2 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#3 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#4 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#5 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#6 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#7 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260629_124239
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    InvalidArgumentException: Invalid controller class: images in E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ComponentDispatcher.php:174
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(59): Joomla\CMS\Dispatcher\ComponentDispatcher->getController('images', 'Api', Array)
+#1 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#2 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#3 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#4 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#5 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#6 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#7 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260629_124511
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Class "Joomgallery\Component\Joomgallery\Api\Serializer\JoomgallerySerializer" not found in E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\View\Images\JsonapiView.php:155
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Factory\MVCFactory.php(220): Joomgallery\Component\Joomgallery\Api\View\Images\JsonapiView->__construct(Array)
+#1 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(609): Joomla\CMS\MVC\Factory\MVCFactory->createView('images', 'api', 'jsonapi', Array)
+#2 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(873): Joomla\CMS\MVC\Controller\BaseController->createView('images', 'api', 'jsonapi', Array)
+#3 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\ApiController.php(224): Joomla\CMS\MVC\Controller\BaseController->getView('images', 'jsonapi', 'api', Array)
+#4 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomla\CMS\MVC\Controller\ApiController->displayList()
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('displaylist')
+#6 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#9 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#10 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#11 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#12 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260629_144833
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Resource not found
+code: 404
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260629_145846
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Save failed with the following error: Table not loaded. Load table first.
+code: 400
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260629_150227
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Save failed with the following error: Table not loaded. Load table first.
+code: 400
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260629_151058
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Call to undefined method Joomla\CMS\Router\ApiRouter::build() in E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php:150
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php(99): Joomla\CMS\Router\Route::link('api', 'index.php?optio...', true, 0, false)
+#1 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Helper\JoomHelper.php(530): Joomla\CMS\Router\Route::_('index.php?optio...')
+#2 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(553): Joomgallery\Component\Joomgallery\Administrator\Helper\JoomHelper::getImg(Object(stdClass), 'thumbnail', true)
+#3 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_finder\src\Indexer\Adapter.php(380): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->index(Object(Joomla\Component\Finder\Administrator\Indexer\Result))
+#4 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(301): Joomla\Component\Finder\Administrator\Indexer\Adapter->reindex('10')
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->onFinderAfterSave(Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#6 E:\wamp64\www\joomgallery5x_dev\plugins\content\finder\src\Extension\Finder.php(77): Joomla\Event\Dispatcher->dispatch('onFinderAfterSa...', Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomla\Plugin\Content\Finder\Extension\Finder->onContentAfterSave(Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\EventAware.php(111): Joomla\Event\Dispatcher->dispatch('onContentAfterS...', Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#9 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\ImageModel.php(686): Joomla\CMS\Application\WebApplication->triggerEvent('onContentAfterS...', Array)
+#10 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\ApiController.php(477): Joomgallery\Component\Joomgallery\Administrator\Model\ImageModel->save(Array)
+#11 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\ApiController.php(388): Joomla\CMS\MVC\Controller\ApiController->save(10)
+#12 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomla\CMS\MVC\Controller\ApiController->edit()
+#13 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('edit')
+#14 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#15 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#16 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#17 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#18 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#19 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#20 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260629_151541
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Call to undefined method Joomla\CMS\Router\ApiRouter::build() in E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php:150
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php(99): Joomla\CMS\Router\Route::link('api', 'index.php?optio...', true, 0, false)
+#1 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Helper\JoomHelper.php(530): Joomla\CMS\Router\Route::_('index.php?optio...')
+#2 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(553): Joomgallery\Component\Joomgallery\Administrator\Helper\JoomHelper::getImg(Object(stdClass), 'thumbnail', true)
+#3 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_finder\src\Indexer\Adapter.php(380): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->index(Object(Joomla\Component\Finder\Administrator\Indexer\Result))
+#4 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(301): Joomla\Component\Finder\Administrator\Indexer\Adapter->reindex('1')
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->onFinderAfterSave(Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#6 E:\wamp64\www\joomgallery5x_dev\plugins\content\finder\src\Extension\Finder.php(77): Joomla\Event\Dispatcher->dispatch('onFinderAfterSa...', Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomla\Plugin\Content\Finder\Extension\Finder->onContentAfterSave(Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\EventAware.php(111): Joomla\Event\Dispatcher->dispatch('onContentAfterS...', Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#9 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\ImageModel.php(686): Joomla\CMS\Application\WebApplication->triggerEvent('onContentAfterS...', Array)
+#10 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\ApiController.php(477): Joomgallery\Component\Joomgallery\Administrator\Model\ImageModel->save(Array)
+#11 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\ApiController.php(388): Joomla\CMS\MVC\Controller\ApiController->save(1)
+#12 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomla\CMS\MVC\Controller\ApiController->edit()
+#13 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('edit')
+#14 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#15 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#16 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#17 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#18 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#19 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#20 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260629_152057
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Save failed with the following error: Table not loaded. Load table first.
+code: 400
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260629_155620
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Call to undefined method Joomla\CMS\Router\ApiRouter::build() in E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php:150
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php(99): Joomla\CMS\Router\Route::link('api', 'index.php?optio...', true, 0, false)
+#1 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Helper\JoomHelper.php(530): Joomla\CMS\Router\Route::_('index.php?optio...')
+#2 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(553): Joomgallery\Component\Joomgallery\Administrator\Helper\JoomHelper::getImg(Object(stdClass), 'thumbnail', true)
+#3 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_finder\src\Indexer\Adapter.php(380): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->index(Object(Joomla\Component\Finder\Administrator\Indexer\Result))
+#4 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(301): Joomla\Component\Finder\Administrator\Indexer\Adapter->reindex('1')
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->onFinderAfterSave(Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#6 E:\wamp64\www\joomgallery5x_dev\plugins\content\finder\src\Extension\Finder.php(77): Joomla\Event\Dispatcher->dispatch('onFinderAfterSa...', Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomla\Plugin\Content\Finder\Extension\Finder->onContentAfterSave(Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\EventAware.php(111): Joomla\Event\Dispatcher->dispatch('onContentAfterS...', Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#9 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\ImageModel.php(686): Joomla\CMS\Application\WebApplication->triggerEvent('onContentAfterS...', Array)
+#10 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\ApiController.php(477): Joomgallery\Component\Joomgallery\Administrator\Model\ImageModel->save(Array)
+#11 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\ApiController.php(388): Joomla\CMS\MVC\Controller\ApiController->save(1)
+#12 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomla\CMS\MVC\Controller\ApiController->edit()
+#13 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('edit')
+#14 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#15 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#16 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#17 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#18 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#19 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#20 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260629_155701
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Save failed with the following error: Table not loaded. Load table first.
+code: 400
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260630_094317
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Call to undefined method Joomla\CMS\Router\ApiRouter::build() in E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php:150
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php(99): Joomla\CMS\Router\Route::link('api', 'index.php?optio...', true, 0, false)
+#1 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Helper\JoomHelper.php(530): Joomla\CMS\Router\Route::_('index.php?optio...')
+#2 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(553): Joomgallery\Component\Joomgallery\Administrator\Helper\JoomHelper::getImg(Object(stdClass), 'thumbnail', true)
+#3 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_finder\src\Indexer\Adapter.php(380): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->index(Object(Joomla\Component\Finder\Administrator\Indexer\Result))
+#4 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(301): Joomla\Component\Finder\Administrator\Indexer\Adapter->reindex('1')
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->onFinderAfterSave(Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#6 E:\wamp64\www\joomgallery5x_dev\plugins\content\finder\src\Extension\Finder.php(77): Joomla\Event\Dispatcher->dispatch('onFinderAfterSa...', Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomla\Plugin\Content\Finder\Extension\Finder->onContentAfterSave(Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\EventAware.php(111): Joomla\Event\Dispatcher->dispatch('onContentAfterS...', Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#9 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\ImageModel.php(686): Joomla\CMS\Application\WebApplication->triggerEvent('onContentAfterS...', Array)
+#10 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\ApiController.php(477): Joomgallery\Component\Joomgallery\Administrator\Model\ImageModel->save(Array)
+#11 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\ApiController.php(388): Joomla\CMS\MVC\Controller\ApiController->save(1)
+#12 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomla\CMS\MVC\Controller\ApiController->edit()
+#13 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('edit')
+#14 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#15 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#16 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#17 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#18 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#19 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#20 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260630_094929
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Call to undefined method Joomla\CMS\Router\ApiRouter::build() in E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php:150
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php(99): Joomla\CMS\Router\Route::link('api', 'index.php?optio...', true, 0, false)
+#1 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Helper\JoomHelper.php(530): Joomla\CMS\Router\Route::_('index.php?optio...')
+#2 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(553): Joomgallery\Component\Joomgallery\Administrator\Helper\JoomHelper::getImg(Object(stdClass), 'thumbnail', true)
+#3 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_finder\src\Indexer\Adapter.php(380): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->index(Object(Joomla\Component\Finder\Administrator\Indexer\Result))
+#4 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(301): Joomla\Component\Finder\Administrator\Indexer\Adapter->reindex('1')
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->onFinderAfterSave(Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#6 E:\wamp64\www\joomgallery5x_dev\plugins\content\finder\src\Extension\Finder.php(77): Joomla\Event\Dispatcher->dispatch('onFinderAfterSa...', Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomla\Plugin\Content\Finder\Extension\Finder->onContentAfterSave(Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\EventAware.php(111): Joomla\Event\Dispatcher->dispatch('onContentAfterS...', Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#9 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\ImageModel.php(686): Joomla\CMS\Application\WebApplication->triggerEvent('onContentAfterS...', Array)
+#10 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\ApiController.php(477): Joomgallery\Component\Joomgallery\Administrator\Model\ImageModel->save(Array)
+#11 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\ApiController.php(388): Joomla\CMS\MVC\Controller\ApiController->save(1)
+#12 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomla\CMS\MVC\Controller\ApiController->edit()
+#13 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('edit')
+#14 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#15 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#16 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#17 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#18 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#19 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#20 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260630_112452
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Save failed with the following error: Table not loaded. Load table first.
+code: 400
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260630_120451
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    RuntimeException: Failed to create model. in E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\ApiController.php:174
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\Controller\LatestcategoryController.php(53): Joomla\CMS\MVC\Controller\ApiController->displayItem()
+#1 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomgallery\Component\Joomgallery\Api\Controller\LatestcategoryController->displayItem()
+#2 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('displayitem')
+#3 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#4 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#6 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#7 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#8 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#9 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260630_144924
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Resource not found
+code: 404
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260630_145055
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Missing required parameter(s): file_extension
+code: 
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260630_145547
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Call to undefined method Joomla\CMS\Router\ApiRouter::build() in E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php:150
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php(99): Joomla\CMS\Router\Route::link('api', 'index.php?optio...', true, 0, false)
+#1 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Helper\JoomHelper.php(530): Joomla\CMS\Router\Route::_('index.php?optio...')
+#2 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(553): Joomgallery\Component\Joomgallery\Administrator\Helper\JoomHelper::getImg(Object(stdClass), 'thumbnail', true)
+#3 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_finder\src\Indexer\Adapter.php(380): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->index(Object(Joomla\Component\Finder\Administrator\Indexer\Result))
+#4 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(301): Joomla\Component\Finder\Administrator\Indexer\Adapter->reindex(24)
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->onFinderAfterSave(Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#6 E:\wamp64\www\joomgallery5x_dev\plugins\content\finder\src\Extension\Finder.php(77): Joomla\Event\Dispatcher->dispatch('onFinderAfterSa...', Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomla\Plugin\Content\Finder\Extension\Finder->onContentAfterSave(Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\EventAware.php(111): Joomla\Event\Dispatcher->dispatch('onContentAfterS...', Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#9 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\ImageModel.php(686): Joomla\CMS\Application\WebApplication->triggerEvent('onContentAfterS...', Array)
+#10 E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\Controller\UploadimgfileController.php(146): Joomgallery\Component\Joomgallery\Administrator\Model\ImageModel->save(Array)
+#11 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomgallery\Component\Joomgallery\Api\Controller\UploadimgfileController->image_data_upload()
+#12 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('image_data_uplo...')
+#13 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#14 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#15 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#16 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#17 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#18 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#19 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260630_151440
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Call to undefined method Joomla\CMS\Router\ApiRouter::build() in E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php:150
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php(99): Joomla\CMS\Router\Route::link('api', 'index.php?optio...', true, 0, false)
+#1 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Helper\JoomHelper.php(530): Joomla\CMS\Router\Route::_('index.php?optio...')
+#2 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(553): Joomgallery\Component\Joomgallery\Administrator\Helper\JoomHelper::getImg(Object(stdClass), 'thumbnail', true)
+#3 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_finder\src\Indexer\Adapter.php(380): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->index(Object(Joomla\Component\Finder\Administrator\Indexer\Result))
+#4 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(301): Joomla\Component\Finder\Administrator\Indexer\Adapter->reindex(25)
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->onFinderAfterSave(Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#6 E:\wamp64\www\joomgallery5x_dev\plugins\content\finder\src\Extension\Finder.php(77): Joomla\Event\Dispatcher->dispatch('onFinderAfterSa...', Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomla\Plugin\Content\Finder\Extension\Finder->onContentAfterSave(Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\EventAware.php(111): Joomla\Event\Dispatcher->dispatch('onContentAfterS...', Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#9 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\ImageModel.php(686): Joomla\CMS\Application\WebApplication->triggerEvent('onContentAfterS...', Array)
+#10 E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\Controller\UploadimgfileController.php(146): Joomgallery\Component\Joomgallery\Administrator\Model\ImageModel->save(Array)
+#11 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomgallery\Component\Joomgallery\Api\Controller\UploadimgfileController->image_data_upload()
+#12 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('image_data_uplo...')
+#13 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#14 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#15 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#16 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#17 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#18 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#19 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260701_083012
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Missing required parameter(s): file_extension
+code: 
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260701_085014
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Call to undefined method Joomla\CMS\Router\ApiRouter::build() in E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php:150
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php(99): Joomla\CMS\Router\Route::link('api', 'index.php?optio...', true, 0, false)
+#1 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Helper\JoomHelper.php(530): Joomla\CMS\Router\Route::_('index.php?optio...')
+#2 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(553): Joomgallery\Component\Joomgallery\Administrator\Helper\JoomHelper::getImg(Object(stdClass), 'thumbnail', true)
+#3 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_finder\src\Indexer\Adapter.php(380): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->index(Object(Joomla\Component\Finder\Administrator\Indexer\Result))
+#4 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(301): Joomla\Component\Finder\Administrator\Indexer\Adapter->reindex(26)
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->onFinderAfterSave(Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#6 E:\wamp64\www\joomgallery5x_dev\plugins\content\finder\src\Extension\Finder.php(77): Joomla\Event\Dispatcher->dispatch('onFinderAfterSa...', Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomla\Plugin\Content\Finder\Extension\Finder->onContentAfterSave(Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\EventAware.php(111): Joomla\Event\Dispatcher->dispatch('onContentAfterS...', Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#9 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\ImageModel.php(686): Joomla\CMS\Application\WebApplication->triggerEvent('onContentAfterS...', Array)
+#10 E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\Controller\UploadimgfileController.php(146): Joomgallery\Component\Joomgallery\Administrator\Model\ImageModel->save(Array)
+#11 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomgallery\Component\Joomgallery\Api\Controller\UploadimgfileController->image_data_upload()
+#12 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('image_data_uplo...')
+#13 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#14 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#15 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#16 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#17 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#18 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#19 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260701_092911
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Call to undefined method Joomla\CMS\Router\ApiRouter::build() in E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php:150
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php(99): Joomla\CMS\Router\Route::link('api', 'index.php?optio...', true, 0, false)
+#1 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Helper\JoomHelper.php(530): Joomla\CMS\Router\Route::_('index.php?optio...')
+#2 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(553): Joomgallery\Component\Joomgallery\Administrator\Helper\JoomHelper::getImg(Object(stdClass), 'thumbnail', true)
+#3 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_finder\src\Indexer\Adapter.php(380): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->index(Object(Joomla\Component\Finder\Administrator\Indexer\Result))
+#4 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(301): Joomla\Component\Finder\Administrator\Indexer\Adapter->reindex(29)
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->onFinderAfterSave(Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#6 E:\wamp64\www\joomgallery5x_dev\plugins\content\finder\src\Extension\Finder.php(77): Joomla\Event\Dispatcher->dispatch('onFinderAfterSa...', Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomla\Plugin\Content\Finder\Extension\Finder->onContentAfterSave(Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\EventAware.php(111): Joomla\Event\Dispatcher->dispatch('onContentAfterS...', Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#9 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\ImageModel.php(686): Joomla\CMS\Application\WebApplication->triggerEvent('onContentAfterS...', Array)
+#10 E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\Controller\UploadimgfileController.php(146): Joomgallery\Component\Joomgallery\Administrator\Model\ImageModel->save(Array)
+#11 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomgallery\Component\Joomgallery\Api\Controller\UploadimgfileController->image_data_upload()
+#12 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('image_data_uplo...')
+#13 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#14 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#15 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#16 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#17 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#18 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#19 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260701_114113
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Call to undefined method Joomla\CMS\Router\ApiRouter::build() in E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php:150
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php(99): Joomla\CMS\Router\Route::link('api', 'index.php?optio...', true, 0, false)
+#1 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Helper\JoomHelper.php(530): Joomla\CMS\Router\Route::_('index.php?optio...')
+#2 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(553): Joomgallery\Component\Joomgallery\Administrator\Helper\JoomHelper::getImg(Object(stdClass), 'thumbnail', true)
+#3 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_finder\src\Indexer\Adapter.php(380): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->index(Object(Joomla\Component\Finder\Administrator\Indexer\Result))
+#4 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(301): Joomla\Component\Finder\Administrator\Indexer\Adapter->reindex(30)
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->onFinderAfterSave(Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#6 E:\wamp64\www\joomgallery5x_dev\plugins\content\finder\src\Extension\Finder.php(77): Joomla\Event\Dispatcher->dispatch('onFinderAfterSa...', Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomla\Plugin\Content\Finder\Extension\Finder->onContentAfterSave(Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\EventAware.php(111): Joomla\Event\Dispatcher->dispatch('onContentAfterS...', Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#9 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\ImageModel.php(686): Joomla\CMS\Application\WebApplication->triggerEvent('onContentAfterS...', Array)
+#10 E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\Controller\UploadimgfileController.php(146): Joomgallery\Component\Joomgallery\Administrator\Model\ImageModel->save(Array)
+#11 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomgallery\Component\Joomgallery\Api\Controller\UploadimgfileController->image_data_upload()
+#12 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('image_data_uplo...')
+#13 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#14 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#15 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#16 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#17 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#18 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#19 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260701_115013
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Call to undefined method Joomla\CMS\Router\ApiRouter::build() in E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php:150
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php(99): Joomla\CMS\Router\Route::link('api', 'index.php?optio...', true, 0, false)
+#1 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Helper\JoomHelper.php(530): Joomla\CMS\Router\Route::_('index.php?optio...')
+#2 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(553): Joomgallery\Component\Joomgallery\Administrator\Helper\JoomHelper::getImg(Object(stdClass), 'thumbnail', true)
+#3 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_finder\src\Indexer\Adapter.php(380): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->index(Object(Joomla\Component\Finder\Administrator\Indexer\Result))
+#4 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(301): Joomla\Component\Finder\Administrator\Indexer\Adapter->reindex(30)
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->onFinderAfterSave(Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#6 E:\wamp64\www\joomgallery5x_dev\plugins\content\finder\src\Extension\Finder.php(77): Joomla\Event\Dispatcher->dispatch('onFinderAfterSa...', Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomla\Plugin\Content\Finder\Extension\Finder->onContentAfterSave(Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\EventAware.php(111): Joomla\Event\Dispatcher->dispatch('onContentAfterS...', Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#9 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\ImageModel.php(686): Joomla\CMS\Application\WebApplication->triggerEvent('onContentAfterS...', Array)
+#10 E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\Controller\UploadimgfileController.php(267): Joomgallery\Component\Joomgallery\Administrator\Model\ImageModel->save(Array)
+#11 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomgallery\Component\Joomgallery\Api\Controller\UploadimgfileController->patch_image_upload_file()
+#12 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('patch_image_upl...')
+#13 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#14 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#15 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#16 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#17 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#18 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#19 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260701_120252
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Call to undefined method Joomla\CMS\Router\ApiRouter::build() in E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php:150
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php(99): Joomla\CMS\Router\Route::link('api', 'index.php?optio...', true, 0, false)
+#1 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Helper\JoomHelper.php(530): Joomla\CMS\Router\Route::_('index.php?optio...')
+#2 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(553): Joomgallery\Component\Joomgallery\Administrator\Helper\JoomHelper::getImg(Object(stdClass), 'thumbnail', true)
+#3 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_finder\src\Indexer\Adapter.php(380): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->index(Object(Joomla\Component\Finder\Administrator\Indexer\Result))
+#4 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(301): Joomla\Component\Finder\Administrator\Indexer\Adapter->reindex(24)
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->onFinderAfterSave(Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#6 E:\wamp64\www\joomgallery5x_dev\plugins\content\finder\src\Extension\Finder.php(77): Joomla\Event\Dispatcher->dispatch('onFinderAfterSa...', Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomla\Plugin\Content\Finder\Extension\Finder->onContentAfterSave(Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\EventAware.php(111): Joomla\Event\Dispatcher->dispatch('onContentAfterS...', Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#9 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\ImageModel.php(686): Joomla\CMS\Application\WebApplication->triggerEvent('onContentAfterS...', Array)
+#10 E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\Controller\UploadimgfileController.php(267): Joomgallery\Component\Joomgallery\Administrator\Model\ImageModel->save(Array)
+#11 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomgallery\Component\Joomgallery\Api\Controller\UploadimgfileController->patch_image_upload_file()
+#12 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('patch_image_upl...')
+#13 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#14 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#15 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#16 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#17 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#18 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#19 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260701_120348
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    RuntimeException: UploadimgfileController: Could not save the image in E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\Controller\UploadimgfileController.php:277
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomgallery\Component\Joomgallery\Api\Controller\UploadimgfileController->patch_image_upload_file()
+#1 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('patch_image_upl...')
+#2 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#3 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#4 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#6 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#7 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#8 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260701_120409
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    RuntimeException: UploadimgfileController: Could not save the image in E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\Controller\UploadimgfileController.php:277
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomgallery\Component\Joomgallery\Api\Controller\UploadimgfileController->patch_image_upload_file()
+#1 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('patch_image_upl...')
+#2 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#3 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#4 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#6 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#7 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#8 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260712_144956
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Resource not found
+code: 404
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260716_143455
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Call to undefined method Joomla\CMS\Router\ApiRouter::build() in E:\wamp64\www\jpatch_5_04\libraries\src\Router\Route.php:150
+Stack trace:
+#0 E:\wamp64\www\jpatch_5_04\libraries\src\Router\Route.php(99): Joomla\CMS\Router\Route::link('api', 'index.php?optio...', true, 0, false)
+#1 E:\wamp64\www\jpatch_5_04\administrator\components\com_joomgallery\src\Helper\JoomHelper.php(530): Joomla\CMS\Router\Route::_('index.php?optio...')
+#2 E:\wamp64\www\jpatch_5_04\plugins\finder\joomgallery\src\Extension\JoomImage.php(553): Joomgallery\Component\Joomgallery\Administrator\Helper\JoomHelper::getImg(Object(stdClass), 'thumbnail', true)
+#3 E:\wamp64\www\jpatch_5_04\administrator\components\com_finder\src\Indexer\Adapter.php(380): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->index(Object(Joomla\Component\Finder\Administrator\Indexer\Result))
+#4 E:\wamp64\www\jpatch_5_04\plugins\finder\joomgallery\src\Extension\JoomImage.php(301): Joomla\Component\Finder\Administrator\Indexer\Adapter->reindex(1)
+#5 E:\wamp64\www\jpatch_5_04\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->onFinderAfterSave(Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#6 E:\wamp64\www\jpatch_5_04\plugins\content\finder\src\Extension\Finder.php(77): Joomla\Event\Dispatcher->dispatch('onFinderAfterSa...', Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#7 E:\wamp64\www\jpatch_5_04\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomla\Plugin\Content\Finder\Extension\Finder->onContentAfterSave(Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#8 E:\wamp64\www\jpatch_5_04\libraries\src\Application\EventAware.php(111): Joomla\Event\Dispatcher->dispatch('onContentAfterS...', Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#9 E:\wamp64\www\jpatch_5_04\administrator\components\com_joomgallery\src\Model\ImageModel.php(686): Joomla\CMS\Application\WebApplication->triggerEvent('onContentAfterS...', Array)
+#10 E:\wamp64\www\jpatch_5_04\api\components\com_joomgallery\src\Controller\UploadimgfileController.php(146): Joomgallery\Component\Joomgallery\Administrator\Model\ImageModel->save(Array)
+#11 E:\wamp64\www\jpatch_5_04\libraries\src\MVC\Controller\BaseController.php(730): Joomgallery\Component\Joomgallery\Api\Controller\UploadimgfileController->image_data_upload()
+#12 E:\wamp64\www\jpatch_5_04\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('image_data_uplo...')
+#13 E:\wamp64\www\jpatch_5_04\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#14 E:\wamp64\www\jpatch_5_04\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#15 E:\wamp64\www\jpatch_5_04\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#16 E:\wamp64\www\jpatch_5_04\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#17 E:\wamp64\www\jpatch_5_04\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#18 E:\wamp64\www\jpatch_5_04\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#19 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260716_143532
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    RuntimeException: UploadimgfileController: Could not save the image in E:\wamp64\www\jpatch_5_04\api\components\com_joomgallery\src\Controller\UploadimgfileController.php:158
+Stack trace:
+#0 E:\wamp64\www\jpatch_5_04\libraries\src\MVC\Controller\BaseController.php(730): Joomgallery\Component\Joomgallery\Api\Controller\UploadimgfileController->image_data_upload()
+#1 E:\wamp64\www\jpatch_5_04\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('image_data_uplo...')
+#2 E:\wamp64\www\jpatch_5_04\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#3 E:\wamp64\www\jpatch_5_04\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#4 E:\wamp64\www\jpatch_5_04\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#5 E:\wamp64\www\jpatch_5_04\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#6 E:\wamp64\www\jpatch_5_04\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#7 E:\wamp64\www\jpatch_5_04\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#8 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260716_143957
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    RuntimeException: UploadimgfileController: Could not save the image in E:\wamp64\www\jpatch_5_04\api\components\com_joomgallery\src\Controller\UploadimgfileController.php:158
+Stack trace:
+#0 E:\wamp64\www\jpatch_5_04\libraries\src\MVC\Controller\BaseController.php(730): Joomgallery\Component\Joomgallery\Api\Controller\UploadimgfileController->image_data_upload()
+#1 E:\wamp64\www\jpatch_5_04\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('image_data_uplo...')
+#2 E:\wamp64\www\jpatch_5_04\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#3 E:\wamp64\www\jpatch_5_04\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#4 E:\wamp64\www\jpatch_5_04\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#5 E:\wamp64\www\jpatch_5_04\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#6 E:\wamp64\www\jpatch_5_04\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#7 E:\wamp64\www\jpatch_5_04\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#8 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260716_144056
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    RuntimeException: UploadimgfileController: Could not save the image in E:\wamp64\www\jpatch_5_04\api\components\com_joomgallery\src\Controller\UploadimgfileController.php:277
+Stack trace:
+#0 E:\wamp64\www\jpatch_5_04\libraries\src\MVC\Controller\BaseController.php(730): Joomgallery\Component\Joomgallery\Api\Controller\UploadimgfileController->patch_image_upload_file()
+#1 E:\wamp64\www\jpatch_5_04\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('patch_image_upl...')
+#2 E:\wamp64\www\jpatch_5_04\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#3 E:\wamp64\www\jpatch_5_04\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#4 E:\wamp64\www\jpatch_5_04\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#5 E:\wamp64\www\jpatch_5_04\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#6 E:\wamp64\www\jpatch_5_04\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#7 E:\wamp64\www\jpatch_5_04\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#8 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260716_144135
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Call to undefined method Joomla\CMS\Router\ApiRouter::build() in E:\wamp64\www\jpatch_5_04\libraries\src\Router\Route.php:150
+Stack trace:
+#0 E:\wamp64\www\jpatch_5_04\libraries\src\Router\Route.php(99): Joomla\CMS\Router\Route::link('api', 'index.php?optio...', true, 0, false)
+#1 E:\wamp64\www\jpatch_5_04\administrator\components\com_joomgallery\src\Helper\JoomHelper.php(530): Joomla\CMS\Router\Route::_('index.php?optio...')
+#2 E:\wamp64\www\jpatch_5_04\plugins\finder\joomgallery\src\Extension\JoomImage.php(553): Joomgallery\Component\Joomgallery\Administrator\Helper\JoomHelper::getImg(Object(stdClass), 'thumbnail', true)
+#3 E:\wamp64\www\jpatch_5_04\administrator\components\com_finder\src\Indexer\Adapter.php(380): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->index(Object(Joomla\Component\Finder\Administrator\Indexer\Result))
+#4 E:\wamp64\www\jpatch_5_04\plugins\finder\joomgallery\src\Extension\JoomImage.php(301): Joomla\Component\Finder\Administrator\Indexer\Adapter->reindex(2)
+#5 E:\wamp64\www\jpatch_5_04\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->onFinderAfterSave(Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#6 E:\wamp64\www\jpatch_5_04\plugins\content\finder\src\Extension\Finder.php(77): Joomla\Event\Dispatcher->dispatch('onFinderAfterSa...', Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#7 E:\wamp64\www\jpatch_5_04\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomla\Plugin\Content\Finder\Extension\Finder->onContentAfterSave(Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#8 E:\wamp64\www\jpatch_5_04\libraries\src\Application\EventAware.php(111): Joomla\Event\Dispatcher->dispatch('onContentAfterS...', Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#9 E:\wamp64\www\jpatch_5_04\administrator\components\com_joomgallery\src\Model\ImageModel.php(686): Joomla\CMS\Application\WebApplication->triggerEvent('onContentAfterS...', Array)
+#10 E:\wamp64\www\jpatch_5_04\api\components\com_joomgallery\src\Controller\UploadimgfileController.php(267): Joomgallery\Component\Joomgallery\Administrator\Model\ImageModel->save(Array)
+#11 E:\wamp64\www\jpatch_5_04\libraries\src\MVC\Controller\BaseController.php(730): Joomgallery\Component\Joomgallery\Api\Controller\UploadimgfileController->patch_image_upload_file()
+#12 E:\wamp64\www\jpatch_5_04\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('patch_image_upl...')
+#13 E:\wamp64\www\jpatch_5_04\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#14 E:\wamp64\www\jpatch_5_04\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#15 E:\wamp64\www\jpatch_5_04\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#16 E:\wamp64\www\jpatch_5_04\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#17 E:\wamp64\www\jpatch_5_04\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#18 E:\wamp64\www\jpatch_5_04\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#19 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260722_202640
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Forbidden
+code: 
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260802_172218
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Call to undefined method Joomla\CMS\Router\ApiRouter::build() in E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php:150
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\Router\Route.php(99): Joomla\CMS\Router\Route::link('api', 'index.php?optio...', true, 0, false)
+#1 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Helper\JoomHelper.php(530): Joomla\CMS\Router\Route::_('index.php?optio...')
+#2 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(553): Joomgallery\Component\Joomgallery\Administrator\Helper\JoomHelper::getImg(Object(stdClass), 'thumbnail', true)
+#3 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_finder\src\Indexer\Adapter.php(380): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->index(Object(Joomla\Component\Finder\Administrator\Indexer\Result))
+#4 E:\wamp64\www\joomgallery5x_dev\plugins\finder\joomgallery\src\Extension\JoomImage.php(301): Joomla\Component\Finder\Administrator\Indexer\Adapter->reindex(10)
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->onFinderAfterSave(Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#6 E:\wamp64\www\joomgallery5x_dev\plugins\content\finder\src\Extension\Finder.php(77): Joomla\Event\Dispatcher->dispatch('onFinderAfterSa...', Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#7 E:\wamp64\www\joomgallery5x_dev\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomla\Plugin\Content\Finder\Extension\Finder->onContentAfterSave(Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#8 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\EventAware.php(111): Joomla\Event\Dispatcher->dispatch('onContentAfterS...', Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#9 E:\wamp64\www\joomgallery5x_dev\administrator\components\com_joomgallery\src\Model\ImageModel.php(686): Joomla\CMS\Application\WebApplication->triggerEvent('onContentAfterS...', Array)
+#10 E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\Controller\UploadimgfileController.php(146): Joomgallery\Component\Joomgallery\Administrator\Model\ImageModel->save(Array)
+#11 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomgallery\Component\Joomgallery\Api\Controller\UploadimgfileController->image_data_upload()
+#12 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('image_data_uplo...')
+#13 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#14 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#15 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#16 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#17 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#18 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#19 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260802_172934
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    RuntimeException: UploadimgfileController: Could not save the image in E:\wamp64\www\joomgallery5x_dev\api\components\com_joomgallery\src\Controller\UploadimgfileController.php:158
+Stack trace:
+#0 E:\wamp64\www\joomgallery5x_dev\libraries\src\MVC\Controller\BaseController.php(730): Joomgallery\Component\Joomgallery\Api\Controller\UploadimgfileController->image_data_upload()
+#1 E:\wamp64\www\joomgallery5x_dev\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('image_data_uplo...')
+#2 E:\wamp64\www\joomgallery5x_dev\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#3 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(433): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#4 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#5 E:\wamp64\www\joomgallery5x_dev\libraries\src\Application\CMSApplication.php(304): Joomla\CMS\Application\ApiApplication->doExecute()
+#6 E:\wamp64\www\joomgallery5x_dev\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#7 E:\wamp64\www\joomgallery5x_dev\api\index.php(31): require_once('E:\\wamp64\\www\\j...')
+#8 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260803_154731
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Save failed with the following error: Error loading menu: api
+code: 400
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260828_112740
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Joomla\CMS\MVC\View\GenericDataException: Unknown column 'category.hidden' in 'where clause'
+Unknown column 'category.hidden' in 'where clause' in E:\wamp64\www\api_6x\libraries\src\MVC\View\JsonApiView.php:135
+Stack trace:
+#0 E:\wamp64\www\api_6x\api\components\com_joomgallery\src\View\Images\JsonapiView.php(162): Joomla\CMS\MVC\View\JsonApiView->displayList()
+#1 E:\wamp64\www\api_6x\libraries\src\MVC\Controller\ApiController.php(286): Joomgallery\Component\Joomgallery\Api\View\Images\JsonapiView->displayList()
+#2 E:\wamp64\www\api_6x\libraries\src\MVC\Controller\BaseController.php(730): Joomla\CMS\MVC\Controller\ApiController->displayList()
+#3 E:\wamp64\www\api_6x\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('displaylist')
+#4 E:\wamp64\www\api_6x\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#5 E:\wamp64\www\api_6x\libraries\src\Application\ApiApplication.php(465): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#6 E:\wamp64\www\api_6x\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#7 E:\wamp64\www\api_6x\libraries\src\Application\CMSApplication.php(320): Joomla\CMS\Application\ApiApplication->doExecute()
+#8 E:\wamp64\www\api_6x\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#9 E:\wamp64\www\api_6x\api\index.php(31): require_once('E:\\wamp64\\www\\a...')
+#10 {main}
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260829_123553
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Resource not found
+code: 404
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260831_190714
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Invalid field: Owner
+code: 
+detail:    
+error:    
+
+
+--------------------------------------------------------
+curlErrResponse: 20260831_193605
+
+---------------------------------------------------------
+!!! >>> Errors found (warning/error) !!!
+---------------------------------------------------------
+
+curl response json errors
+title:     Internal server error
+code: 500
+detail:    Error: Call to undefined method Joomla\CMS\Router\ApiRouter::build() in E:\wamp64\www\api_6x\libraries\src\Router\Route.php:150
+Stack trace:
+#0 E:\wamp64\www\api_6x\libraries\src\Router\Route.php(99): Joomla\CMS\Router\Route::link('api', 'index.php?optio...', true, 0, false)
+#1 E:\wamp64\www\api_6x\administrator\components\com_joomgallery\src\Helper\JoomHelper.php(559): Joomla\CMS\Router\Route::_('index.php?optio...')
+#2 E:\wamp64\www\api_6x\plugins\finder\joomgallery\src\Extension\JoomImage.php(553): Joomgallery\Component\Joomgallery\Administrator\Helper\JoomHelper::getImg(Object(stdClass), 'thumbnail', true)
+#3 E:\wamp64\www\api_6x\administrator\components\com_finder\src\Indexer\Adapter.php(380): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->index(Object(Joomla\Component\Finder\Administrator\Indexer\Result))
+#4 E:\wamp64\www\api_6x\plugins\finder\joomgallery\src\Extension\JoomImage.php(906): Joomla\Component\Finder\Administrator\Indexer\Adapter->reindex(48)
+#5 E:\wamp64\www\api_6x\plugins\finder\joomgallery\src\Extension\JoomImage.php(331): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->itemStateChange(Array, 0, true)
+#6 E:\wamp64\www\api_6x\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomgallery\Plugin\Finder\Joomgallery\Extension\JoomImage->onFinderAfterSave(Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#7 E:\wamp64\www\api_6x\plugins\content\finder\src\Extension\Finder.php(77): Joomla\Event\Dispatcher->dispatch('onFinderAfterSa...', Object(Joomla\CMS\Event\Finder\AfterSaveEvent))
+#8 E:\wamp64\www\api_6x\libraries\vendor\joomla\event\src\Dispatcher.php(454): Joomla\Plugin\Content\Finder\Extension\Finder->onContentAfterSave(Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#9 E:\wamp64\www\api_6x\libraries\src\Application\EventAware.php(111): Joomla\Event\Dispatcher->dispatch('onContentAfterS...', Object(Joomla\CMS\Event\Model\AfterSaveEvent))
+#10 E:\wamp64\www\api_6x\administrator\components\com_joomgallery\src\Model\CategoryModel.php(718): Joomla\CMS\Application\WebApplication->triggerEvent('onContentAfterS...', Array)
+#11 E:\wamp64\www\api_6x\libraries\src\MVC\Controller\ApiController.php(515): Joomgallery\Component\Joomgallery\Administrator\Model\CategoryModel->save(Array)
+#12 E:\wamp64\www\api_6x\libraries\src\MVC\Controller\ApiController.php(425): Joomla\CMS\MVC\Controller\ApiController->save(3)
+#13 E:\wamp64\www\api_6x\libraries\src\MVC\Controller\BaseController.php(730): Joomla\CMS\MVC\Controller\ApiController->edit()
+#14 E:\wamp64\www\api_6x\libraries\src\Dispatcher\ApiDispatcher.php(61): Joomla\CMS\MVC\Controller\BaseController->execute('edit')
+#15 E:\wamp64\www\api_6x\libraries\src\Component\ComponentHelper.php(361): Joomla\CMS\Dispatcher\ApiDispatcher->dispatch()
+#16 E:\wamp64\www\api_6x\libraries\src\Application\ApiApplication.php(465): Joomla\CMS\Component\ComponentHelper::renderComponent('com_joomgallery')
+#17 E:\wamp64\www\api_6x\libraries\src\Application\ApiApplication.php(116): Joomla\CMS\Application\ApiApplication->dispatch()
+#18 E:\wamp64\www\api_6x\libraries\src\Application\CMSApplication.php(320): Joomla\CMS\Application\ApiApplication->doExecute()
+#19 E:\wamp64\www\api_6x\api\includes\app.php(50): Joomla\CMS\Application\CMSApplication->execute()
+#20 E:\wamp64\www\api_6x\api\index.php(31): require_once('E:\\wamp64\\www\\a...')
+#21 {main}
+error:    
+
+
