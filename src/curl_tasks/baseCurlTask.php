@@ -17,7 +17,6 @@ enum eDataFileType: string
     case base64 = 'base64';
 }
 
-
 /**
  * Base class prepares for filename list
  */
@@ -78,7 +77,6 @@ class baseCurlTask extends baseExecuteTasks
 
         try
         {
-
             $this->oCurl = curl_init();
 
             $this->oExchangeData = new exchangeData();

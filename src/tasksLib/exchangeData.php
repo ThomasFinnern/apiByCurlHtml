@@ -5,11 +5,12 @@ namespace Finnern\apiByCurlHtml\src\tasksLib;
 // use CurlHandle;
 
 //use Finnern\apiByCurlHtml\src\tasksLib\option;
+use Finnern\apiByCurlHtml\src\curl_tasks\baseCurlTask;
 
 /**
  * Not used originated from buildExtension project
  */
-class exchangeData extends baseExecutionTask implements executeTasksInterface
+class exchangeData extends baseExecuteTasks implements executeTasksInterface
 {
     public array $keepParams;
     public array $fetchParams;
