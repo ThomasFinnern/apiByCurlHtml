@@ -272,7 +272,7 @@ function patchResourceOption(tasks $tasks, string $taskFile)
 
             // Value set for 'auto response file required'
             $option = $options->getOption('isCreateAutoResponseFile');
-            if (!empty($option->value))
+            if ($option->toBool())
             {
                 // New name
                 $responseFile = substr($taskFile, 0, -4) . '.json';

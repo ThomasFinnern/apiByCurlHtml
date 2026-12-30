@@ -235,19 +235,19 @@ class baseCurlTask extends baseExecuteTasks
 
                 case strtolower('isLoadResponseFile'):
                     print ('     option ' . $option->name . ': "' . $option->value . '"' . PHP_EOL);
-                    $this->isLoadResponseFile = boolval($option->value);
+                    $this->isLoadResponseFile = $option->toBool();
                     $isOptionConsumed         = true;
                     break;
 
                 case strtolower('isKeepResponseJson'):
                     print ('     option ' . $option->name . ': "' . $option->value . '"' . PHP_EOL);
-                    $this->isKeepResponseJson = boolval($option->value);
+                    $this->isKeepResponseJson = $option->toBool();
                     $isOptionConsumed         = true;
                     break;
 
                 case strtolower('is'):
                     print ('     option ' . $option->name . ': "' . $option->value . '"' . PHP_EOL);
-                    $this->is         = boolval($option->value);
+                    $this->is         = $option->toBool();
                     $isOptionConsumed = true;
                     break;
 

@@ -77,7 +77,7 @@ task:patch
 - URL = `baseUrl/apiPath` + `/urlRouterParam`... + `?urlQueryParam&`... (both options can be repeated).
 - The request body is JSON built from `/param` (a JSON `"key": value` fragment, wrapped in single quotes), `/paramsFile` (JSON file) and `/dataFile` (sent base64 encoded as `content`).
 - `/joomlaTokenAuto` derives the token file from `baseUrl` (`token_<site folder>.txt`). It must come after `baseUrl` and `apiPath`, as options are handled in order. `/baseUrlFile` reads the URL from a file and accepts only `http://`.
-- Flags read with `boolval()` treat `=false` as true; use `=0`.
+- Flags: `/isFlag`, `=true` and `=1` are true, `=false` and `=0` are false. Always consume a flag with `$option->toBool()`: PHP takes the text `false` as true.
 - `/accept` and `/contentType` are not used for the real call (`setHeaders()` has fixed values). `/apiPathId` is parsed but not added to the URL.
 
 ## Tokens and generated files
@@ -105,9 +105,9 @@ task:get
 
 ## Shared library `tasksLib` (roadmap)
 
-`src/tasksLib` and `..\buildExtension\src\tasksLib` (sibling repository) must behave the same. The plan is to extract them later into one common library. A third copy with lower priority is `..\maintainWebsite\src\tasksLib`. Until then:
+`src/tasksLib` and `..\buildExtension\src\tasksLib` (sibling repository) must behave the same. They are being replaced by the shared library in the sibling repository `..\tasksLib` (`src/tasksLib` and `src/fileNamesLib`, namespace `Finnern\tasksLib\src`, see its README). maintainWebsite already uses it; apiByCurlHtml and then buildExtension follow. Until then:
 
-- Make every change to `tasksLib` in apiByCurlHtml and buildExtension, or tell the user that the other copy still needs it. Mention maintainWebsite as well. Only the namespace may differ (`Finnern\apiByCurlHtml` / `Finnern\BuildExtension` / `Finnern\maintainWebsite`).
+- Make every change in the library `..\tasksLib` first and run its `src/tasksLib_regressionTests/tasksLib_tests.php`. Then make it in the copies of apiByCurlHtml and buildExtension, or tell the user that they still need it. Only the namespace may differ (`Finnern\tasksLib` / `Finnern\apiByCurlHtml` / `Finnern\BuildExtension`).
 - Do not add project-specific code to `tasksLib`.
 - `tasksLib` depends on `fileNamesLib` (through `baseExecuteTasks`), which is also duplicated and has to be extracted with it or decoupled.
 
@@ -120,11 +120,9 @@ State 2026-12-30: `task`, `tasks`, `option`, `options`, `commandLineLib` and the
 | `exchangeData.php` | present (API specific) | missing |
 | `fileNamesLib/fileDateTime.php` | test code at the end commented out | test code runs whenever the class is loaded |
 
-`curlCmdLineData` calls the inherited `extractTaskFromLines()`, so it relies on `baseExecuteTasks` extending `task`.
+In the library `baseExecuteTasks` does not extend `task` (private `$name` in classes of buildExtension would conflict) and `exchangeData.php` is not included: it moves to `curl_tasks`. `curlCmdLineData::extractTaskFromFile()` calls the inherited `extractTaskFromLines()`, which is then missing; the method is not used.
 
-`maintainWebsite` equals the apiByCurlHtml column (`tasksLib` and `fileNamesLib`), except that `exchangeData.php` is missing.
-
-Known bugs in all copies:
+Known bugs in the library and both copies:
 
 - `tasks::getTask()` returns a string instead of the `task`; `getTask()` and `options::getOption()` throw a `TypeError` when nothing is found.
 - `baseExecuteTasks::assignFilesNames()` loops over its own list instead of the parameter, so no file names are taken over.
