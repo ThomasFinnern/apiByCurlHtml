@@ -4,12 +4,11 @@ namespace Finnern\apiByCurlHtml\src\curl_tasks;
 
 use AllowDynamicProperties;
 use Finnern\apiByCurlHtml\src\lib\dirs;
-use Finnern\apiByCurlHtml\src\tasksLib\baseExecuteTasks;
-use Finnern\apiByCurlHtml\src\tasksLib\exchangeData;
-use Finnern\apiByCurlHtml\src\tasksLib\option;
+use Finnern\tasksLib\src\tasksLib\baseExecuteTasks;
+use Finnern\tasksLib\src\tasksLib\option;
 use Finnern\apiByCurlHtml\src\uri\uriHelper;
 
-//use Finnern\apiByCurlHtml\src\tasksLib\option;
+//use Finnern\tasksLib\src\tasksLib\option;
 
 enum eDataFileType: string
 {

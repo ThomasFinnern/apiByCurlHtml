@@ -7,10 +7,10 @@ use Finnern\apiByCurlHtml\src\curl_tasks\getCurlTask;
 use Finnern\apiByCurlHtml\src\curl_tasks\patchCurlTask;
 use Finnern\apiByCurlHtml\src\curl_tasks\postCurlTask;
 use Finnern\apiByCurlHtml\src\curl_tasks\putCurlTask;
-use Finnern\apiByCurlHtml\src\fileNamesLib\fileNamesList;
-use Finnern\apiByCurlHtml\src\tasksLib\executeTasksInterface;
-use Finnern\apiByCurlHtml\src\tasksLib\task;
-use Finnern\apiByCurlHtml\src\tasksLib\tasks;
+use Finnern\tasksLib\src\fileNamesLib\fileNamesList;
+use Finnern\tasksLib\src\tasksLib\executeTasksInterface;
+use Finnern\tasksLib\src\tasksLib\task;
+use Finnern\tasksLib\src\tasksLib\tasks;
 
 $HELP_MSG = <<<EOT
     >>>

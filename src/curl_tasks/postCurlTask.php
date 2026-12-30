@@ -3,9 +3,9 @@
 namespace Finnern\apiByCurlHtml\src\curl_tasks;
 
 
-use Finnern\apiByCurlHtml\src\tasksLib\executeTasksInterface;
-use Finnern\apiByCurlHtml\src\tasksLib\option;
-use Finnern\apiByCurlHtml\src\tasksLib\task;
+use Finnern\tasksLib\src\tasksLib\executeTasksInterface;
+use Finnern\tasksLib\src\tasksLib\option;
+use Finnern\tasksLib\src\tasksLib\task;
 
 /**
  * post curl class

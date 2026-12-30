@@ -47,3 +47,5 @@ function CurlApi_autoloader(string $class)
 
 spl_autoload_register('CurlApi_autoloader');
 
+// shared library, expected in folder tasksLib beside this project
+require_once __DIR__ . '/../../../tasksLib/src/autoload/autoload.php';

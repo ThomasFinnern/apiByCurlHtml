@@ -3,7 +3,7 @@
 namespace Finnern\apiByCurlHtml\src\task_http_file;
 
 use Finnern\apiByCurlHtml\src\curl_tasks\baseCurlTask;
-use Finnern\apiByCurlHtml\src\tasksLib\task;
+use Finnern\tasksLib\src\tasksLib\task;
 
 class curlCmdLineData extends baseCurlTask
 {
@@ -68,45 +68,6 @@ class curlCmdLineData extends baseCurlTask
             $hasError = -101;
         }
 
-    }
-
-    /**
-     * Extract single task from lines of file
-     * See *.tsk (*.opt) for examples
-     *
-     * @param   string  $taskFile
-     *
-     * @return $this
-     */
-    public function extractTaskFromFile(string $taskFile): task
-    {
-        print('*********************************************************' . PHP_EOL);
-        print ("extractTaskFromFile: " . $taskFile . PHP_EOL);
-        print('---------------------------------------------------------' . PHP_EOL);
-
-        $this->clear();
-
-        try
-        {
-            if (!is_file($taskFile))
-            {
-                // not working $realPath = realpath($taskFile);
-                throw new \Exception('Task file not found: "' . $taskFile . '"');
-            }
-
-            $content = file_get_contents($taskFile); //Get the file
-            $lines   = explode("\n", $content); //Split the file by each line
-
-            $this->extractTaskFromLines($lines);
-
-        }
-        catch (\Exception $e)
-        {
-            echo '!!! Error: Exception: ' . $e->getMessage() . PHP_EOL;
-            $hasError = -101;
-        }
-
-        return $this;
     }
 
 //    protected function extractFileData($lines = []): int

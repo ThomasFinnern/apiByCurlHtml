@@ -131,7 +131,8 @@ Sadly the joomla token must be present but we do not want to upload them to gith
 
 ### Tasks base code
 
-Code in folder tasksLib handles complete tasks and option interpretation into objects
+The shared library [tasksLib](https://github.com/ThomasFinnern/tasksLib) handles complete tasks and option interpretation into objects.
+It must be checked out in the folder `tasksLib` beside this project.
 
 ### *lib folders
 

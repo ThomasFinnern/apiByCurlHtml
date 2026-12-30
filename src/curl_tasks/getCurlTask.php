@@ -3,8 +3,8 @@
 namespace Finnern\apiByCurlHtml\src\curl_tasks;
 
 
-use Finnern\apiByCurlHtml\src\tasksLib\executeTasksInterface;
-use Finnern\apiByCurlHtml\src\tasksLib\option;
+use Finnern\tasksLib\src\tasksLib\executeTasksInterface;
+use Finnern\tasksLib\src\tasksLib\option;
 
 /**
  * get curl class
@@ -45,7 +45,7 @@ class getCurlTask extends baseCurlTask implements executeTasksInterface
     }
 
 
-    public function assignTask(\Finnern\apiByCurlHtml\src\tasksLib\task $task): int
+    public function assignTask(\Finnern\tasksLib\src\tasksLib\task $task): int
     {
         $this->taskName = $task->name;
 

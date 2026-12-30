@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-PHP command line scripts that run HTTP calls against Joomla Web Services APIs (core, RSGallery2, JoomGallery, lang4dev). Each call is described in a `*.tsk` file. A `*.tsk` file can also be converted to a PhpStorm `*.http` file or to a curl `*.bat`. Work in progress; no Composer, no build step, no test framework.
+PHP command line scripts that run HTTP calls against Joomla Web Services APIs (core, RSGallery2, JoomGallery, lang4dev). Each call is described in a `*.tsk` file. A `*.tsk` file can also be converted to a PhpStorm `*.http` file or to a curl `*.bat`. Work in progress; no Composer, no build step, no test framework. Needs the shared library `..\tasksLib` checked out beside this project.
 
 ## Commands
 
@@ -26,10 +26,13 @@ cd src\task_http_file
 & $php -l <file.php>
 
 # Check parsing of a task file without sending anything
-cd src\tasksLib
-& $php tasksCmd.php -f ..\tasksLib_regressionTests\tasksMultiple\tasks_optionPerLine.tsk
+cd ..\tasksLib\src\tasksLib
+& $php tasksCmd.php -f <file.tsk>
 
-# The only self-checking test script (prints "test n successful")
+# Tests of the library (tasks, options, flags)
+& $php ..\tasksLib\src\tasksLib_regressionTests\tasksLib_tests.php
+
+# Test of the path names for the converters (prints "test n successful")
 cd src\lib
 & $php AutoSrcDstPathFileNames_tests.php
 ```
@@ -44,8 +47,8 @@ cd src\lib
 
 Flow of a call:
 
-1. `src/curlApiTasksCmd.php` parses the arguments and lets `tasksLib\tasks` read the `*.tsk` file into `task` objects (name + `options`). It also replaces `/isCreateAutoResponseFile=true` with a `responseFile` named like the task file (`x.tsk` -> `x.json`).
-2. `src/curlApiTasks.php` maps the task name to a class in a `switch` (`get`, `put`, `post`, `patch`, `delete`) and calls `assignTask()` and `execute()`. File list tasks (`createFileNamesList` ...) are leftovers from the `buildExtension` project, where `tasksLib` and `fileNamesLib` originate.
+1. `src/curlApiTasksCmd.php` parses the arguments and lets `tasks` of the shared library read the `*.tsk` file into `task` objects (name + `options`). It also replaces `/isCreateAutoResponseFile=true` with a `responseFile` named like the task file (`x.tsk` -> `x.json`).
+2. `src/curlApiTasks.php` maps the task name to a class in a `switch` (`get`, `put`, `post`, `patch`, `delete`) and calls `assignTask()` and `execute()`. File list tasks (`createFileNamesList` ...) are leftovers from the `buildExtension` project.
 3. `src/curl_tasks/*CurlTask.php` are thin: they set the verb. Nearly everything else is in `baseCurlTask.php`: options, token, URL, headers, JSON body, response handling.
 4. `curlResponse` separates the JSON from text before or after it (PHP warnings of the server). `curlErrResponse` / `curlErrorObject` hold curl errors and Joomla `error` / `errors` answers.
 
@@ -54,11 +57,11 @@ Converters: `task_http_file\tsk2httpFile` handles all directions. `tskFileData`,
 - `*.http` -> `*.tsk` is unfinished: the body of `tskFileData::createFileLines()` is commented out, so the target file is empty. `http2tskFile.php` is not the implementation, its `execute()` only throws.
 - `curl_tasks/curlApi_HttpCall*.php` is an older entry point, not used by `curlApiTasks`. The README still names it as the start; use `curlApiTasksCmd.php`.
 
-Autoloading: `Finnern\apiByCurlHtml\src\<folder>\<class>` maps to `src/<folder>/<class>.php`. File name and class name must match.
+Autoloading: `Finnern\apiByCurlHtml\src\<folder>\<class>` maps to `src/<folder>/<class>.php`, `Finnern\tasksLib\src\<folder>\<class>` to the same path in `..\tasksLib`. File name and class name must match.
 
 ### Adding things
 
-- **New option:** add a `case` in `baseCurlTask::assignBaseOption()` **and** copy the property in `assignBaseCurlData()`, otherwise the converters lose it. Exchange options (`exchangeFile`, `keepParam`, ...) are in `tasksLib/exchangeData.php`; so far they are only parsed, fetching values from a response is a stub.
+- **New option:** add a `case` in `baseCurlTask::assignBaseOption()` **and** copy the property in `assignBaseCurlData()`, otherwise the converters lose it. Exchange options (`exchangeFile`, `keepParam`, ...) are in `curl_tasks/exchangeData.php`; so far they are only parsed, fetching values from a response is a stub.
 - **New task:** class extending `baseCurlTask` and implementing `executeTasksInterface`, plus a `case` in `curlApiTasks::execute()`.
 
 ## `*.tsk` files
@@ -103,28 +106,11 @@ task:get
 
 `_baseUrls.txt` in the same folder selects the Joomla site for all task files with `/baseUrlFile`: the first line that is not commented is used. A few files, and all in `J!_api_demo/code`, set `/baseUrl` directly.
 
-## Shared library `tasksLib` (roadmap)
+## Shared library `tasksLib`
 
-`src/tasksLib` and `..\buildExtension\src\tasksLib` (sibling repository) must behave the same. They are being replaced by the shared library in the sibling repository `..\tasksLib` (`src/tasksLib` and `src/fileNamesLib`, namespace `Finnern\tasksLib\src`, see its README). maintainWebsite already uses it; apiByCurlHtml and then buildExtension follow. Until then:
+Tasks, options, `baseExecuteTasks` and the file name classes come from the sibling repository `..\tasksLib` (`src/tasksLib`, `src/fileNamesLib`, namespace `Finnern\tasksLib\src`). `src/autoload/autoload.php` loads it from the folder beside this project.
 
-- Make every change in the library `..\tasksLib` first and run its `src/tasksLib_regressionTests/tasksLib_tests.php`. Then make it in the copies of apiByCurlHtml and buildExtension, or tell the user that they still need it. Only the namespace may differ (`Finnern\tasksLib` / `Finnern\apiByCurlHtml` / `Finnern\BuildExtension`).
-- Do not add project-specific code to `tasksLib`.
-- `tasksLib` depends on `fileNamesLib` (through `baseExecuteTasks`), which is also duplicated and has to be extracted with it or decoupled.
-
-State 2026-12-30: `task`, `tasks`, `option`, `options`, `commandLineLib` and the `*Cmd.php` files are identical apart from the namespace. Open differences:
-
-| File | apiByCurlHtml | buildExtension |
-|---|---|---|
-| `baseExecuteTasks.php` | extends `task`, implements the interface, stubs for `execute()` / `text()` | stand-alone class, has `callerProjectId` (default `rsg2`) and an empty `assignBaseOption()` |
-| `executeTasksInterface.php` | `assignFilesNames()` commented out | `assignFilesNames()` required |
-| `exchangeData.php` | present (API specific) | missing |
-| `fileNamesLib/fileDateTime.php` | test code at the end commented out | test code runs whenever the class is loaded |
-
-In the library `baseExecuteTasks` does not extend `task` (private `$name` in classes of buildExtension would conflict) and `exchangeData.php` is not included: it moves to `curl_tasks`. `curlCmdLineData::extractTaskFromFile()` calls the inherited `extractTaskFromLines()`, which is then missing; the method is not used.
-
-Known bugs in the library and both copies:
-
-- `tasks::getTask()` returns a string instead of the `task`; `getTask()` and `options::getOption()` throw a `TypeError` when nothing is found.
-- `baseExecuteTasks::assignFilesNames()` loops over its own list instead of the parameter, so no file names are taken over.
-- `tasks::extractTasksFromString()` also splits at `task:` inside a quoted value.
-- A task file with a UTF-8 BOM loses its first task.
+- The library is used directly from its working folder: a change there affects this project and maintainWebsite at once. Run `tasksLib_tests.php` after each change.
+- buildExtension still has own copies of `tasksLib` and `fileNamesLib` (roadmap: switch it too). Until then repeat changes there, or tell the user that they are missing.
+- Do not add project-specific code to the library. Derive from its classes here, like `baseCurlTask` from `baseExecuteTasks`.
+- Known bugs of the library are listed in its README.

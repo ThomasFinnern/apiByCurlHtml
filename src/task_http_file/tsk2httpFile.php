@@ -4,9 +4,9 @@ namespace Finnern\apiByCurlHtml\src\task_http_file;
 
 use Finnern\apiByCurlHtml\src\curl_tasks\baseCurlTask;
 use Finnern\apiByCurlHtml\src\lib\AutoSrcDstPathFileNames;
-use Finnern\apiByCurlHtml\src\tasksLib\executeTasksInterface;
-use Finnern\apiByCurlHtml\src\tasksLib\options;
-use Finnern\apiByCurlHtml\src\tasksLib\task;
+use Finnern\tasksLib\src\tasksLib\executeTasksInterface;
+use Finnern\tasksLib\src\tasksLib\options;
+use Finnern\tasksLib\src\tasksLib\task;
 
 $HELP_MSG = <<<EOT
     >>>

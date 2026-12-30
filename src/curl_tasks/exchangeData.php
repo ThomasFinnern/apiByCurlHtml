@@ -1,14 +1,15 @@
 <?php
 
-namespace Finnern\apiByCurlHtml\src\tasksLib;
+namespace Finnern\apiByCurlHtml\src\curl_tasks;
 
-// use CurlHandle;
-
-//use Finnern\apiByCurlHtml\src\tasksLib\option;
-use Finnern\apiByCurlHtml\src\curl_tasks\baseCurlTask;
+use Finnern\tasksLib\src\tasksLib\baseExecuteTasks;
+use Finnern\tasksLib\src\tasksLib\executeTasksInterface;
+use Finnern\tasksLib\src\tasksLib\option;
+use Finnern\tasksLib\src\tasksLib\options;
+use Finnern\tasksLib\src\tasksLib\task;
 
 /**
- * Not used originated from buildExtension project
+ * Keep values of a response in a file and use them in following calls (not finished)
  */
 class exchangeData extends baseExecuteTasks implements executeTasksInterface
 {

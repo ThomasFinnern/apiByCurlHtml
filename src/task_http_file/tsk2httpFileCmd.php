@@ -4,9 +4,9 @@ namespace Finnern\apiByCurlHtml\src\task_http_file;
 
 require_once '../autoload/autoload.php';
 
-use Finnern\apiByCurlHtml\src\tasksLib\commandLineLib;
-use Finnern\apiByCurlHtml\src\tasksLib\option;
-use Finnern\apiByCurlHtml\src\tasksLib\task;
+use Finnern\tasksLib\src\tasksLib\commandLineLib;
+use Finnern\tasksLib\src\tasksLib\option;
+use Finnern\tasksLib\src\tasksLib\task;
 
 $HELP_MSG = <<<EOT
     >>>
