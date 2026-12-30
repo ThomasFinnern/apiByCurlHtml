@@ -110,7 +110,7 @@ task:get
 
 Tasks, options, `baseExecuteTasks` and the file name classes come from the sibling repository `..\tasksLib` (`src/tasksLib`, `src/fileNamesLib`, namespace `Finnern\tasksLib\src`). `src/autoload/autoload.php` loads it from the folder beside this project.
 
-- The library is used directly from its working folder: a change there affects this project and maintainWebsite at once. Run `tasksLib_tests.php` after each change.
-- buildExtension still has own copies of `tasksLib` and `fileNamesLib` (roadmap: switch it too). Until then repeat changes there, or tell the user that they are missing.
+- The library is used directly from its working folder: a change there affects this project, buildExtension and maintainWebsite at once. Run `tasksLib_tests.php` after each change.
+- No project has own copies of `tasksLib` and `fileNamesLib` any more. Change them only in the library.
 - Do not add project-specific code to the library. Derive from its classes here, like `baseCurlTask` from `baseExecuteTasks`.
 - Known bugs of the library are listed in its README.
