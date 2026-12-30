@@ -70,6 +70,13 @@ $tasksLine = ' task:curlApi_HttpCall' . ' /type=component' . ' /srcRoot="./../..
 $taskFile = '../../apiByCurlHtml/src/curl_tsk_files/jg_patchCategory.tsk';
 
 
+// tasks given on the command line replace the debug settings above
+if (isset($options['t']) || isset($options['f']))
+{
+    $tasksLine = '';
+    $taskFile  = '';
+}
+
 foreach ($options as $idx => $option)
 {
     print ("idx: " . $idx . PHP_EOL);
