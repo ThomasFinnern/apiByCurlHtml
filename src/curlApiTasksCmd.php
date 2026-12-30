@@ -39,9 +39,13 @@ variables
 
 $collectedTasks = new tasks;
 
-$tasksLine = ' task:curlApi_HttpCall' . ' /type=component' . ' /srcRoot="./../../RSGallery2_J4"' //    . ' /isNoRecursion=true'
-    . ' /buildDir="./../.packages"'//    . ' /adminPath='
-;
+//--- debug settings: fast replacement for command line options ---------------
+// Used only when none of -t, -f, -c is given. Everything set here is executed
+
+$tasksLine = '';
+//$tasksLine = 'task:get /baseUrl="http://127.0.0.1/joomla5x/api/index.php" /apiPath="v1/rsgallery2/galleries" /joomlaTokenAuto';
+
+$tasksFile = '';
 
 //$tasksFile = '../../apiByCurlHtml/src/curl_tsk_files/rsg2_getGalleries.tsk';
 //$tasksFile = '../../apiByCurlHtml/src/curl_tsk_files/rsg2_getGallery.tsk';
@@ -104,6 +108,14 @@ $tasksFile = '../../J!_api_demo/code/.apiTests/sec_getVersion.tsk';
 $optionFiles = [];
 $additionalParams = [];
 // $additionalParams[] = "/urlRouterParam=5";
+
+// tasks given by command line replace the debug settings above
+if (isset($options['t']) || isset($options['f']) || isset($options['c']))
+{
+    $tasksLine      = '';
+    $tasksFile      = '';
+    $collectedTasks = new tasks();
+}
 
 foreach ($options as $idx => $option)
 {
@@ -176,27 +188,35 @@ $tasks        = new tasks();
 
 //--- extract tasks from string or file ------------------
 
+// Each source which is set adds its tasks
+
+// kept separate: the auto response file name is derived from this file
+$fileTasks = new tasks();
+
 if (!empty ($tasksFile))
 {
-    print ("taskFile found: " . $tasksFile . PHP_EOL);
-    $tasks = $tasks->extractTasksFromFile($tasksFile);
+    print ("Tasks from file: " . $tasksFile . PHP_EOL);
+    $fileTasks->extractTasksFromFile($tasksFile);
+    $tasks->assignTasks($fileTasks);
 }
-else
+
+if ($collectedTasks->count() > 0)
 {
-    if ($collectedTasks->count() > 0)
-    {
-        $tasks->assignTasks($collectedTasks);
-    }
-    else
-    {
-        print ("tasksFile empty, TaskLine: " . $tasksLine . PHP_EOL);
-        $tasks = $tasks->extractTasksFromString($tasksLine);
-//        if (empty ($testTasks))
-        if (count($tasks->tasks) == 0)
-        {
-            print ("!!! Error no tasks created by taskline: " . $tasksLine . '"' . PHP_EOL);
-        }
-    }
+    print ("Tasks collected: " . $collectedTasks->count() . PHP_EOL);
+    $tasks->assignTasks($collectedTasks);
+}
+
+if (!empty ($tasksLine))
+{
+    print ("Tasks from line: " . $tasksLine . PHP_EOL);
+    $tasks->extractTasksFromString($tasksLine);
+}
+
+// no source delivered a task
+if ($tasks->count() == 0)
+{
+    print ("!!! Error: no task defined by task file (-f), collected files (-c) or task line (-t) !!!" . PHP_EOL);
+    $hasError = 1;
 }
 
 //--- The first tasks may get additional options ------------------------------
@@ -270,7 +290,7 @@ function patchResourceOption(tasks $tasks, string $taskFile)
 if (!empty ($tasksFile))
 {
     // create resource file option on  requested
-    patchResourceOption($tasks, $tasksFile);
+    patchResourceOption($fileTasks, $tasksFile);
 
 }
 
