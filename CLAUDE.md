@@ -86,7 +86,22 @@ task:patch
 - Console output, `*.http` and curl `*.bat` files contain the token in clear text. `src/curl_http_files/`, `src/curl_cmdLine/` and `src/results/` are ignored by git for that reason.
 - Failing calls append to `xErrCollections/err_collection.*.txt`. These files are tracked, so running tasks makes the working tree dirty.
 - Paths in `*.tsk` and `*.bat` files, and a few in the PHP code, are absolute (`d:\Entwickl\2026\_gitHub\...`; `baseCurlTask::getTokenFile()` still has a `2025` path).
-- Further `*.tsk` files are in `.apiTests` folders of sibling projects (`RSGallery2_J4_Dev`, `JoomGallery_fith_dev`, `J!_api_demo/code`).
+
+## Task files in the projects: `.apiTests`
+
+The task files in daily use are not in this repository but in the folder `.apiTests` of the sibling projects (`RSGallery2_J4_Dev`, `JoomGallery_fith_dev`, `J!_api_demo/code`, ...). Nearly each `*.tsk` has a `*.bat` with the same name that calls `curlApiTasksCmd.php -f`. A change of options or parsing here affects all of them.
+
+Typical content, `RSGallery2_J4_Dev\.apiTests\rsg2_getGalleries.tsk` without the commented lines:
+
+```
+task:get
+/apiPath="v1/rsgallery2/galleries"
+/baseUrlFile="d:\Entwickl\2026\_gitHub\RSGallery2_J4_Dev\.apiTests\_baseUrls.txt"
+/joomlaTokenAuto
+/isCreateAutoResponseFile=true
+```
+
+`_baseUrls.txt` in the same folder selects the Joomla site for all task files with `/baseUrlFile`: the first line that is not commented is used. A few files, and all in `J!_api_demo/code`, set `/baseUrl` directly.
 
 ## Shared library `tasksLib` (roadmap)
 

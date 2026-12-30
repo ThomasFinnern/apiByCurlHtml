@@ -56,6 +56,27 @@ The token may be taken directly with option /joomlaToken="<token>"
 A double slash at the beginning defines a comment line.  
 Example: ```// This is a comment line ...```
 
+### Task files in projects: folder .apiTests
+
+The task files for the API of a project are kept in the folder `.apiTests` of that project, for example in
+`RSGallery2_J4_Dev`, `JoomGallery_fith_dev` or `J!_api_demo/code`.
+Nearly each `*.tsk` file has a `*.bat` file with the same name, which starts it with `curlApiTasksCmd.php`.
+
+Example: `RSGallery2_J4_Dev/.apiTests/rsg2_getGalleries.tsk` (without the commented lines)
+
+```
+task:get
+/apiPath="v1/rsgallery2/galleries"
+/baseUrlFile="d:\Entwickl\2026\_gitHub\RSGallery2_J4_Dev\.apiTests\_baseUrls.txt"
+/joomlaTokenAuto
+/isCreateAutoResponseFile=true
+```
+
+* `/baseUrlFile`: the first line in `_baseUrls.txt` which is not commented is used as base url. So all task files
+  with this option can be switched to a different Joomla site in one place. Others use `/baseUrl` directly
+* `/joomlaTokenAuto`: uses the token file matching the site in the base url
+* `/isCreateAutoResponseFile=true`: writes the response to `rsg2_getGalleries.json` beside the task file
+
 ## *.tsk files option
 
 Attention: Actually no space onleft or right side of '='. Example /option=option value
