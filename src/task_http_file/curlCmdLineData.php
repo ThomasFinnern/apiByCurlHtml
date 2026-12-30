@@ -252,10 +252,11 @@ class curlCmdLineData extends baseCurlTask
 
         //--- content transfer line -------------------------------
 
+        // image data
         if (isset ($this->params['content']))
         {
             //$cmdLines[]    = $tab . '-H Content-Type: multipart/form-data' . '\" ^';
-            $cmdLines[]    = $tab . '-H \"Content-Type: multipart/mixed' . '\" ^';
+            $cmdLines[] = $tab . '-H \"Content-Type: multipart/mixed' . '\" ^';
 
             $savedFileName = $this->saveContent();
             $contentLine   = $tab . '-F content=@\"' . $savedFileName . '\" ^';
@@ -267,6 +268,11 @@ class curlCmdLineData extends baseCurlTask
             }
 //            $lines[] = 'ECHO ' . substr($contentLine, 0, -1) . '....';
         }
+//        else
+//        {
+//            // json
+//            $cmdLines[] = $tab . '-H \"Content-Type: ' . $this->contentType . '\" ^';
+//        }
 
         //--- curl parameter -------------------------------
 
@@ -281,6 +287,10 @@ class curlCmdLineData extends baseCurlTask
                 $lines[] = 'ECHO ' . substr($parameterLines, 0, -1);
             }
         }
+
+        //--- accept type line -------------------------------
+
+        $cmdLines[] = $tab . '-H \"Accept: ' . $this->contentType . '\" ^';
 
         //--- X-Token -----------------------------------------
 
@@ -375,9 +385,9 @@ class curlCmdLineData extends baseCurlTask
 //
 //        $oldLine = $line;
 
-        $pre = 'curl -s --show-error ';
+        $pre  = 'curl -s --show-error ';
         $task = ' -X ' . strtoupper($this->taskName);
-        $url = $this->urlPath();
+        $url  = $this->urlPath();
         $post = ' ^';
 
         // $line = $pre . $task . ' ' . $url . $post;
@@ -487,7 +497,7 @@ class curlCmdLineData extends baseCurlTask
 
         if (!empty($this->dataFile))
         {
-            $saveFileName =  basename($this->dataFile) . '.base64';
+            $saveFileName = basename($this->dataFile) . '.base64';
         }
 
 // Here other file creation ...

@@ -266,4 +266,3 @@ class httpFileData extends baseCurlTask // baseHttpFileData // see baseCurlTask
 
 }
 
-
